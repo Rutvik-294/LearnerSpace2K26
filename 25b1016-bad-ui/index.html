@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HYDRAULIC_PDF_COMPRESSOR.EXE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="flash-overlay" id="flash"></div>
+
+    <div class="intro-modal" id="intro-modal">
+        <div class="intro-content">
+            <h2 style="color: #ff3333; margin-top: 0;">⚠️ CLASSIFIED PROTOTYPE</h2>
+            <p>Yo.</p>
+            <p>So I saw everyone crying about the strict 5MB upload limits on the university portal. Normal people use tiny web algorithms to compress their files. Boring.</p>
+            <p>I had a better idea. <strong>What if we just physically squish the bytes?</strong></p>
+            <p>Wahh... behold my new creation: The <em>Hydraulic PDF Compressor</em>. It uses pure, unregulated mechanical force to crush your documents into submission.</p>
+            <p><strong>HOW TO USE:</strong> Mash the spacebar to bring the hammer down. But watch the pressure gauge—if you pump it too fast, the cylinder blows and your file decompresses back to its original size.</p>
+            <p>Good luck.</p>
+            <button class="start-btn" id="start-app-btn">INITIALIZE ENGINE</button>
+        </div>
+    </div>
+
+    <div class="window">
+        <div class="titlebar">
+            <span>⚙️ HYDRAULIC_PDF_COMPRESSOR.EXE (v1.0.4)</span>
+            <div class="window-controls"><span></span><span></span><span></span></div>
+        </div>
+
+        <div class="workspace">
+            <div class="press-chamber">
+                <div class="piston" id="piston"></div>
+                <div class="pdf-icon" id="pdf-icon" style="display: none;">PDF</div>
+                <div class="anvil"></div>
+            </div>
+
+            <div class="dashboard">
+                <div>
+                    <label class="file-select-btn" id="file-label">
+                        📁 UPLOAD OVERSIZED PDF
+                        <input type="file" id="file-input" accept=".pdf, *">
+                    </label>
+
+                    <div class="metrics">
+                        <div>Filename: <span id="meta-name">None</span></div>
+                        <div>Current Size: <span id="meta-size" class="danger-text">0.00 MB</span></div>
+                        <div>Portal Target: <span class="highlight">5.00 MB</span></div>
+                    </div>
+
+                    <div class="gauge-container" style="margin-bottom: 12px;">
+                        <div class="gauge-label">
+                            <span>INTERNAL HYDRAULIC PRESSURE:</span>
+                            <span id="pressure-txt">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="pressure-fill"></div>
+                        </div>
+                    </div>
+
+                    <div class="gauge-container">
+                        <div class="gauge-label">
+                            <span>COMPRESSION PROGRESS:</span>
+                            <span id="size-txt">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="size-fill"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 20px; display: flex; flex-direction: column; gap: 10px;">
+                    <button class="smash-btn" id="smash-btn" disabled>MASH SPACEBAR TO SMASH</button>
+                    <button class="download-btn" id="download-btn">📥 DOWNLOAD COMPRESSED PDF</button>
+                    <button class="reset-btn" id="reset-btn" style="display: none;">⏏️ EJECT & COMPRESS ANOTHER FILE</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
